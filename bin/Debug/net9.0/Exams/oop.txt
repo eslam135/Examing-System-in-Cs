@@ -1,0 +1,22 @@
+Subject: Object Oriented Programming
+Time: 30
+
+QTYPE: TF
+Header: Basics
+Marks: 5
+Body: C# supports multiple inheritance through classes.
+Answer: False
+
+QTYPE: ONE
+Header: Polymorphism
+Marks: 5
+Body: Which keyword allows method overriding in C#?
+Options: static, override, sealed, new
+Answer: 1
+
+QTYPE: ALL
+Header: OOP Principles
+Marks: 10
+Body: Which of the following are considered core OOP principles?
+Options: Encapsulation, Inheritance, Compilation, Polymorphism
+Answer: 0,1,3

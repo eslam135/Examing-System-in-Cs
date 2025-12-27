@@ -1,0 +1,3 @@
+Basics | C# supports multiple inheritance through classes. | Marks: 5
+Polymorphism | Which keyword allows method overriding? | Marks: 5
+OOP Principles | Which of the following are OOP pillars? | Marks: 10

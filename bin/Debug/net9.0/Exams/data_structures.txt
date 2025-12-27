@@ -1,0 +1,22 @@
+Subject: Data Structures
+Time: 25
+
+QTYPE: TF
+Header: Arrays
+Marks: 5
+Body: Accessing an element in an array by index is an O(1) operation.
+Answer: True
+
+QTYPE: ONE
+Header: Linked Lists
+Marks: 5
+Body: Which data structure allows efficient insertion at the beginning?
+Options: Array, Stack, Linked List, Heap
+Answer: 2
+
+QTYPE: ALL
+Header: Trees
+Marks: 10
+Body: Which of the following are properties of a binary search tree?
+Options: Left subtree values are smaller, Right subtree values are greater, Tree must be balanced, In-order traversal yields sorted data
+Answer: 0,1,3

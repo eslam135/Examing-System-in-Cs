@@ -1,0 +1,22 @@
+Subject: Algorithms
+Time: 35
+
+QTYPE: TF
+Header: Complexity
+Marks: 5
+Body: Binary search works correctly only on sorted data.
+Answer: True
+
+QTYPE: ONE
+Header: Sorting
+Marks: 5
+Body: Which sorting algorithm has an average time complexity of O(n log n)?
+Options: Bubble Sort, Insertion Sort, Merge Sort, Selection Sort
+Answer: 2
+
+QTYPE: ALL
+Header: Graph Algorithms
+Marks: 10
+Body: Which algorithms can be used to find the shortest path in a graph?
+Options: Dijkstra, Kruskal, Bellman-Ford, Prim
+Answer: 0,2
